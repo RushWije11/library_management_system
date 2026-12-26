@@ -1,4 +1,4 @@
-package com.icet.project.controllers;
+package controllers;
 
 public class AddMemberPageController {
 }
